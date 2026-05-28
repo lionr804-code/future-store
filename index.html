@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FUTURE STORE</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- ICONS -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- LOADER -->
+    <div id="loader">
+
+        <div class="loader-ring"></div>
+
+        <h1>FUTURE STORE</h1>
+
+    </div>
+
+    <!-- THREE JS BACKGROUND -->
+    <canvas id="bg"></canvas>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            FUTURE<span>STORE</span>
+        </div>
+
+        <nav>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="login.html">Login</a></li>
+
+            </ul>
+
+        </nav>
+        <div class="nav-icons">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+        
+            <div class="cart-icon">
+        
+                <i class="fa-solid fa-cart-shopping"></i>
+        
+                <span class="cart-count">
+                    0
+                </span>
+        
+            </div>
+        
+            <i class="fa-solid fa-user"></i>
+        
+        </div>
+
+    </header>
+
+    <!-- ========================================= -->
+<!-- HERO SECTION -->
+<!-- ========================================= -->
+
+<section class="hero">
+
+    <!-- LEFT SIDE -->
+
+    <div class="hero-left">
+
+        <!-- SMALL IMAGE -->
+
+        <div class="mini-image">
+
+            <img
+            src="images/headphone-small.png"
+            alt="Headphone">
+
+        </div>
+
+        <!-- TEXT -->
+
+        <h1>
+
+            FUTURE<br>
+            SOUND<br>
+            <span>EXPERIENCE</span>
+
+        </h1>
+
+        <p>
+
+            Discover futuristic premium headphones
+            crafted with immersive sound technology,
+            luxury design and next generation comfort.
+
+        </p>
+
+        <!-- BUTTONS -->
+
+        <div class="hero-buttons">
+
+            <a href="products.html">
+        
+                <button class="shop-btn">
+        
+                    SHOP NOW
+        
+                </button>
+        
+            </a>
+        
+            <a href="dashboard.html">
+        
+                <button class="explore-btn">
+        
+                    EXPLORE
+        
+                </button>
+        
+            </a>
+        
+        </div>
+
+    <!-- RIGHT SIDE -->
+
+    <div class="hero-right">
+
+        <!-- GLOW -->
+
+        <div class="glow glow1"></div>
+        <div class="glow glow2"></div>
+
+        <!-- PLATFORM -->
+
+        <div class="glass-platform"></div>
+
+        <!-- MAIN IMAGE -->
+
+        <img
+        src="images/headphone-main.png"
+        alt="Headphone"
+        class="main-headphone">
+
+    </div>
+
+</section>
+
+
+    <!-- PRODUCTS -->
+
+    <section class="featured-products">
+
+        <div class="section-title">
+
+            <h2>FEATURED PRODUCTS</h2>
+
+            <p>
+                Trending premium collections
+            </p>
+
+        </div>
+
+        <div class="product-grid">
+
+            <div class="product-card glass-card">
+
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1200&auto=format&fit=crop">
+
+                <h3>Luxury Sneakers</h3>
+
+                <p>$240</p>
+
+                <button>Add To Cart</button>
+
+            </div>
+
+            <div class="product-card glass-card">
+
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=1200&auto=format&fit=crop">
+
+                <h3>Wireless Headset</h3>
+
+                <p>$180</p>
+
+                <button>Add To Cart</button>
+
+            </div>
+
+            <div class="product-card glass-card">
+
+                <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?q=80&w=1200&auto=format&fit=crop">
+
+                <h3>Royal Perfume</h3>
+
+                <p>$120</p>
+
+                <button>Add To Cart</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- AI ASSISTANT -->
+
+    <div class="ai-assistant">
+
+        <div class="ai-header">
+
+            AI ASSISTANT
+
+        </div>
+
+        <div class="ai-body">
+
+            Hello 👋 Welcome to Future Store.
+
+        </div>
+
+        <input type="text"
+            placeholder="Ask anything...">
+
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>FUTURESTORE</h2>
+
+        <p>
+            Luxury Fashion & Technology Experience
+        </p>
+
+    </footer>
+
+    <!-- ========================================= -->
+<!-- CART SIDEBAR -->
+<!-- ========================================= -->
+
+<div class="cart-sidebar">
+
+    <div class="cart-header">
+
+        <h2>Your Cart</h2>
+
+        <i class="fa-solid fa-xmark close-cart"></i>
+
+    </div>
+
+    <div class="cart-items">
+
+    </div>
+
+    <div class="cart-footer">
+
+        <h3>
+
+            Total:
+            <span class="cart-total">$0</span>
+
+        </h3>
+
+        <a href="checkout.html">
+
+            <button class="checkout-btn">
+
+                CHECKOUT
+
+            </button>
+
+        </a>
+
+    </div>
+
+</div>
+
+    <script src="script.js"></script>
+
+    <script type="module"
+    src="three-background.js"></script>
+
+
+</body>
+
+</html>
